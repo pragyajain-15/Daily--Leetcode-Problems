@@ -1,0 +1,13 @@
+class Solution {
+    public int missingNumber(int[] arr) {
+        int n = arr.length;
+        int arrsum =0;
+        for(int i =0;i<n;i++){
+            arrsum+=arr[i];
+        }
+        int sum = (n*(n+1))/2;
+        int missingsum = sum-arrsum;
+        return missingsum;
+
+    }
+}
